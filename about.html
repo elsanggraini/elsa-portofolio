@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Elsa Anggraini — Multidisciplinary Informatics student specializing in Software & Mobile Development, System Analysis, Data Analytics, and UI/UX." />
+  <title>About | Elsa Anggraini</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body data-page="about">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <a href="index.html" class="back-link">&lt;&lt; Back to Home</a>
+        <span class="section-eyebrow" style="display:flex;margin-bottom:0.5rem;">About Me</span>
+        <h1 class="section-title">Who am I?</h1>
+        <p class="section-subtitle">
+          Bridging Software &amp; Mobile Engineering, System Analysis (UML, ERD, LRS, SDLC), Database &amp; Data Analytics, and User-Centered UI/UX.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="about-split">
+          <div class="about-paragraphs" id="about-paragraphs"></div>
+          <div class="card">
+            <div class="skill-group-meta">Quick Actions</div>
+            <h2 class="font-serif" style="font-size:1.35rem;color:var(--accent-cream);margin-bottom:0.65rem;">
+              Explore My Work
+            </h2>
+            <p style="color:var(--text-secondary);font-size:0.93rem;margin-bottom:1.25rem;">
+              View my complete 12-project archive or inspect my academic background and published research.
+            </p>
+            <div class="btn-group">
+              <a href="projects.html" class="btn btn-primary">Project Archive</a>
+              <button type="button" class="btn btn-secondary" data-open-cv="true">Download CV</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="section-header" style="margin-top:2.5rem;">
+          <span class="section-eyebrow">Multidisciplinary Focus</span>
+          <h2 class="section-title" style="font-size:clamp(1.5rem,3vw,2rem);">Core Engineering Pillars</h2>
+        </div>
+        <div class="grid-2" id="about-pillars" style="margin-bottom:3rem;"></div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.35rem;">
+          <div>
+            <span class="section-eyebrow" style="margin-bottom:0.3rem;">Capabilities</span>
+            <h2 class="section-title" style="font-size:clamp(1.5rem,3vw,2rem);">Interactive Skills Matrix</h2>
+          </div>
+          <div class="filter-bar" id="about-skills-filters" aria-label="Filter skills matrix"></div>
+        </div>
+        <div class="grid-3" id="about-skills-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

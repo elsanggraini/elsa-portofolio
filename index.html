@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Elsa Anggraini — Informatics Student at UBSI focusing on Software & Mobile Development, System Analysis, and Data Analytics." />
+  <title>Elsa Anggraini | Tech, Analytics &amp; Mobile Development</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body data-page="home">
+  <!-- Shared Navigation Header (rendered from js/script.js) -->
+  <header id="site-header"></header>
+
+  <main>
+    <!-- ====================================================================
+         1. HERO SECTION + STATS STRIP + QUICK NAVIGATION CARDS
+         ==================================================================== -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-content-single">
+          <div>
+            <p class="hero-greeting" id="hero-greeting">Hi, I'm Elsa <span class="greeting-wave" aria-hidden="true"></span></p>
+            <h1 class="hero-title">
+              <span id="hero-headline">Tech, Analytics &amp; Mobile Development</span>
+            </h1>
+            <p class="hero-subtitle-line" id="hero-subheadline">Informatics Student at UBSI · GPA 3.59</p>
+            <p class="hero-description" id="hero-summary">
+              Bridging the gap between clean software development, data pipeline engineering, and solving real-world problems through data-driven software and reliable system management.
+            </p>
+            <div class="btn-group">
+              <a href="projects.html" class="btn btn-primary">Explore Projects</a>
+              <a href="contacts.html" class="btn btn-ghost">Contact Me</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Stats Strip -->
+        <div class="stats-grid" id="hero-stats" aria-label="Portfolio summary metrics"></div>
+
+        <!-- Quick Section Navigation Cards removed -->
+        <div id="quick-nav-grid" style="display:none;" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         2. ABOUT ME & INTERACTIVE SKILLS MATRIX
+         ==================================================================== -->
+    <section class="section" id="about-preview">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">About Me</span>
+          <h2 class="section-title">Who am I?</h2>
+        </div>
+
+        <div class="about-paragraphs" id="home-about-paragraphs" style="margin-bottom:2.25rem;"></div>
+
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.25rem;">
+          <h3 class="font-serif" style="font-size:1.45rem;">Skills &amp; Tech Stack</h3>
+          <div class="filter-bar" id="home-skills-filters" aria-label="Filter skills by domain"></div>
+        </div>
+        <div class="grid-3" id="home-skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         3. ACADEMIC & JOURNAL PUBLICATION SPOTLIGHT
+         ==================================================================== -->
+    <section class="section" id="education-preview">
+      <div class="container">
+        <div class="section-header" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;">
+          <div>
+            <span class="section-eyebrow">Academic</span>
+            <h2 class="section-title">Education &amp; Research</h2>
+          </div>
+          <a href="education.html" class="text-link-cta">Academic details →</a>
+        </div>
+        <div id="home-education-container"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         4. FEATURED PROJECTS (3 Cards + All Projects >> Link)
+         ==================================================================== -->
+    <section class="section" id="featured-projects">
+      <div class="container">
+        <div class="section-header" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;">
+          <div>
+            <span class="section-eyebrow">Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <a href="projects.html" class="text-link-cta">All Projects &gt;&gt;</a>
+        </div>
+
+        <div class="grid-3" id="featured-projects-grid"></div>
+
+        <div style="margin-top:1.75rem;">
+          <a href="projects.html" class="btn btn-secondary">All Projects (12 Archive) &gt;&gt;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         5. EXPERIENCES (Filterable Timeline)
+         ==================================================================== -->
+    <section class="section" id="experience-preview">
+      <div class="container">
+        <div class="section-header" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;">
+          <div>
+            <span class="section-eyebrow">Career &amp; Community</span>
+            <h2 class="section-title">Experiences</h2>
+          </div>
+          <a href="experience.html" class="text-link-cta">View full timeline →</a>
+        </div>
+
+        <div class="filter-bar" id="home-exp-filters" style="margin-bottom:1.5rem;"></div>
+        <div class="timeline" id="home-exp-list"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         6. CERTIFICATIONS (Interactive Preview Cards)
+         ==================================================================== -->
+    <section class="section" id="certificates-preview">
+      <div class="container">
+        <div class="section-header" style="flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;">
+          <div>
+            <span class="section-eyebrow">Credentials</span>
+            <h2 class="section-title">Certifications</h2>
+          </div>
+          <a href="certificates.html" class="text-link-cta">All certifications →</a>
+        </div>
+
+        <div class="filter-bar" id="home-cert-filters" style="margin-bottom:1.5rem;"></div>
+        <div class="grid-3" id="home-cert-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         7. LET'S CONNECT (Quick Contact CTA)
+         ==================================================================== -->
+    <section class="section" id="connect-preview">
+      <div class="container">
+        <div class="spotlight-card">
+          <span class="section-eyebrow" style="margin-bottom:0.6rem;">Get in Touch</span>
+          <h2 class="section-title" style="margin-bottom:0.75rem;">Let's Connect</h2>
+          <p id="home-availability" style="color:var(--text-secondary);max-width:60ch;margin-bottom:0.75rem;"></p>
+          <p class="font-mono" style="font-size:0.84rem;color:var(--accent-cream);margin-bottom:1.5rem;">
+            📍 <span id="home-location">Kebon Jeruk, Jakarta Barat, Indonesia</span>
+          </p>
+          <div class="btn-group" id="home-connect-links"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
