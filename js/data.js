@@ -52,7 +52,7 @@ window.PORTFOLIO_DATA = {
      2. HERO METRIC COUNTERS (4 Cards below Hero)
      ------------------------------------------------------------------------ */
   stats: [
-    { value: "12", label: "Projects" },
+    { value: "14", label: "Projects" },
     { value: "3.59", label: "Current GPA" },
     { value: "1", label: "Research Published" },
     { value: "3", label: "Years IT Experience" }
@@ -172,6 +172,33 @@ window.PORTFOLIO_DATA = {
        - "Research & IoT"
      ------------------------------------------------------------------------ */
   projects: [
+    {
+  id: "konnect-contract-bot",
+  year: "2026",
+  featured: true,
+  publishedBadge: "INTERNSHIP PROJECT · PT TELKOM AKSES",
+  title: "KONNECT: Contract Management Bot",
+  fullTitle:
+    "KONNECT (Kontrak NBS Connected Tool): Telegram-Based Contract Information Retrieval and Monitoring Automation",
+  categoryLabel: "Automation System",
+  filterCategory: "Software Development",
+  tone: "development",
+  summary:
+    "A Telegram-based automation tool developed to simplify contract information retrieval and document monitoring within the New Business Solutions (NBS) division through integration with Google Sheets.",
+  workflow: [
+    "Analyzed contract data management requirements and designed the bot interaction flow.",
+    "Developed Telegram Bot functionality using Google Apps Script and Telegram Bot API.",
+    "Integrated Google Sheets as a centralized data source for retrieving contract information.",
+    "Implemented automated data retrieval and structured responses through Telegram commands.",
+    "Designed data synchronization and document monitoring workflows."
+  ],
+  outcomes: [
+    "Simplified access to contract information through a Telegram-based interface.",
+    "Connected Google Sheets data with Telegram Bot to support faster information retrieval.",
+    "Provided an automated approach to contract information monitoring within the NBS division."
+  ],
+  tech: ["Google Apps Script", "Google Sheets", "Telegram Bot API", "JavaScript"]
+},
   {
   id: "larasta-sales-management",
   year: "2026",
@@ -195,7 +222,7 @@ window.PORTFOLIO_DATA = {
     "Designed an integrated system concept connecting Account Manager activities with administrative monitoring.",
     "Established structured workflows for sales tracking, document verification, and transaction management."
   ],
-  tech: ["Flutter", "UI/UX Design", "Figma", "System Analysis", "Database Design"]
+  tech: ["UI/UX Design", "Figma", "System Analysis", "Database Design"]
 },
     {
       id: "kmeans-f1-2026",
