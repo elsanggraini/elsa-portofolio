@@ -172,6 +172,31 @@ window.PORTFOLIO_DATA = {
        - "Research & IoT"
      ------------------------------------------------------------------------ */
   projects: [
+  {
+  id: "larasta-sales-management",
+  year: "2026",
+  featured: true,
+  publishedBadge: "INTERNSHIP PROJECT · PT TELKOM AKSES",
+  title: "LARASTA: Sales Management System",
+  fullTitle:
+    "Design and Development of an Integrated Sales Management System for Account Managers and Administrators",
+  categoryLabel: "Business Application",
+  filterCategory: "Software Development",
+  tone: "development",
+  summary:
+    "An internal sales management system designed to streamline Account Manager activities through a mobile application and centralized web-based admin dashboard, covering customer management, task scheduling, opportunity tracking, and sales monitoring.",
+  workflow: [
+    "Analyzed business requirements and mapped sales workflows for Account Managers and administrators.",
+    "Designed UI/UX for a mobile application featuring customer management, task scheduling, calendar, and opportunity tracking.",
+    "Designed a web-based admin dashboard for centralized monitoring of customers, sales activities, opportunities, deals, purchase orders, BAST, and cash-in.",
+    "Structured system workflows to support document verification, transaction monitoring, and incentive management."
+  ],
+  outcomes: [
+    "Designed an integrated system concept connecting Account Manager activities with administrative monitoring.",
+    "Established structured workflows for sales tracking, document verification, and transaction management."
+  ],
+  tech: ["Flutter", "UI/UX Design", "Figma", "System Analysis", "Database Design"]
+},
     {
       id: "kmeans-f1-2026",
       year: "2026",
@@ -191,7 +216,7 @@ window.PORTFOLIO_DATA = {
         "Trained K-Means models in Scikit-learn and visualized driver performance tiers using Seaborn."
       ],
       outcomes: [
-        "Peer-reviewed and published in JUTEI (Jurnal Teknologi Informasi), Vol. 10 No. 1, April 2026 (indexed in DOAJ & SINTA 4).",
+        "Peer-reviewed and published in JUTEI (Jurnal Teknologi Informasi), Vol. 10 No. 1, April 2026 (indexed in SINTA 4).",
         "Delivered reproducible driver segmentation benchmarks across pace, qualifying delta, and finish consistency."
       ],
       tech: ["Python", "Scikit-learn", "FastF1", "Pandas", "K-Means", "Seaborn"],
