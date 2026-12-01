@@ -494,12 +494,12 @@ window.PORTFOLIO_DATA = {
     publication: {
       journal: "JUTEI (Jurnal Teknologi Informasi)",
       issue: "Vol. 10 No. 1 · April 2026",
-      indexing: "DOAJ · SINTA 4",
+      indexing: "SINTA 4",
       title:
         "Implementation of K-Means Clustering: Mapping Driver Performance in the 2026 F1 New Regulation Era",
       abstract:
         "Peer-reviewed research applying unsupervised K-Means clustering on telemetry and race consistency data to classify Formula 1 driver performance tiers under the 2026 technical regulation framework.",
-      tags: ["Peer-Reviewed Journal", "K-Means Clustering", "FastF1", "DOAJ Indexed"]
+      tags: ["Peer-Reviewed Journal", "K-Means Clustering", "FastF1", "SINTA 4 Indexed"]
     }
   },
 
@@ -516,7 +516,7 @@ window.PORTFOLIO_DATA = {
       category: "Internship",
       typeLabel: "Work Experience",
       description:
-        "Supported business solution operations and telecommunication service delivery, coordinating technical requirements, resolving operational inquiries, and maintaining clear documentation across service workflows."
+        "Contributed to internal system development and business process automation through LARASTA Sales Management System and KONNECT Telegram Bot, while supporting document management and administrative operations."
     },
     {
       id: "rtc-member-2026",
